@@ -1,0 +1,21 @@
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#101827"/><stop offset=".58" stop-color="#05090f"/><stop offset="1" stop-color="#010204"/></radialGradient>
+ <radialGradient id="red"><stop stop-color="#ff4545"/><stop offset=".45" stop-color="#9c101b"/><stop offset="1" stop-color="#28070c"/></radialGradient>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#aab3c2"/><stop offset="1" stop-color="#566171"/></linearGradient>
+ <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#253247" stroke-opacity=".45" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+<g opacity=".15" fill="none" stroke="#53647b"><circle cx="810" cy="450" r="370"/><circle cx="810" cy="450" r="325"/><path d="M810 0V900M340 450H1280M0 230H1600M0 670H1600"/></g>
+<g fill="#34465f" opacity=".24"><path d="M340 205l65-38 52 14 27 44-35 30-8 43-48 14-30-31-50-9-20-36zM510 145l94-42 88 24 32 48-42 27-14 63-63 8-31-43-59-7-25-42zM770 200l80-38 73 18 28 44-42 32-16 61-51 11-28-41-45-12-25-41zM1010 210l82-33 73 32 40 62-51 31-19 56-60-7-30-52-59-20zM1220 490l90-31 75 48-15 62-69 29-58-36z"/></g>
+<g stroke="#aab5c7" fill="none" opacity=".9" stroke-width="2">
+<path d="M810 300L1000 450 810 600 620 450Z"/><path d="M810 330L960 450 810 570 660 450Z"/><path d="M810 300V600M620 450H1000M676 316L944 584M944 316L676 584"/>
+<ellipse cx="810" cy="450" rx="126" ry="94"/><ellipse cx="810" cy="450" rx="92" ry="69"/><ellipse cx="810" cy="450" rx="58" ry="43"/>
+</g><circle cx="810" cy="450" r="34" fill="#b20d1b" opacity=".7" filter="url(#glow)"/><circle cx="810" cy="450" r="24" fill="url(#red)"/>
+<g fill="url(#metal)" font-family="Arial,sans-serif" text-anchor="middle"><text x="810" y="265" font-size="104" font-weight="700" letter-spacing="18">IRIS</text><path d="M570 287H1050" stroke="#c7cfda" stroke-width="2"/><text x="810" y="330" font-size="27" letter-spacing="9">INTELLIGENCE AGENCY</text></g>
+<g fill="none" stroke="#8e1d2a" stroke-width="2" opacity=".7"><circle cx="1175" cy="350" r="82"/><circle cx="1175" cy="350" r="56"/><path d="M1070 350H1280M1175 245V455"/></g>
+<g fill="#d0d7e2" font-family="Arial,sans-serif" letter-spacing="4"><text x="155" y="58" font-size="17">BLACK IRIS DEPARTMENT</text><text x="155" y="86" font-size="13" opacity=".7">CLASSIFIED INVESTIGATION DIVISION</text><text x="1370" y="58" font-size="13" text-anchor="end">SECURE NETWORK // ENCRYPTED</text><text x="1330" y="695" font-size="14" text-anchor="middle">INVESTIGATE  ·  ANALYSE  ·  UNCOVER</text></g>
+<g fill="none" stroke="#52627a" opacity=".5"><path d="M145 110H1450M145 740H1450"/></g>
+<g opacity=".2" fill="#151e2d"><path d="M0 500Q150 350 270 480T500 700L0 900Z"/></g>
+</svg>
